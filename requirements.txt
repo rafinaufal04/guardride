@@ -1,6 +1,6 @@
-streamlit
-scikit-learn
-joblib
-pandas
+streamlit==1.57.0
+scikit-learn==1.7.2
+joblib==1.5.2
+pandas==2.2.3
 Sastrawi==1.0.1
-streamlit-local-storage
+streamlit-local-storage==0.0.25

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.vscode/
+dataset/
+MNB_vs_SVM.ipynb
+pages/analitik.py

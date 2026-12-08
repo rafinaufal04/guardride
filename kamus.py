@@ -53,7 +53,7 @@ KAMUS_SLANG_GABUNGAN: dict = {
     'bayaren': 'bayarkan', 'ngirimi': 'mengirimi', 'ngirimke': 'kirimkan', 'kirimke': 'kirimkan', 'ganti': 'ganti',
     'ngganti': 'mengganti', 'nyicil': 'mencicil', 'ngutang': 'berhutang', 'utang': 'hutang', 'nyilih': 'meminjam',
     'silih': 'pinjam', 'nyilihke': 'pinjamkan', 'mbatalno': 'batalkan', 'mbatalke': 'batalkan', 'batalke': 'batalkan',
-    'nolak': 'menolak', 'ditolak': 'ditolak', 'wegah': 'tidak mau', 'emoh': 'tidak mau', 'ora gelem': 'tidak mau',
+    'nolak': 'menolak', 'ditolak': 'ditolak', 'wegah': 'enggan', 'emoh': 'tidak mau', 'ora gelem': 'tidak mau',
     'ra gelem': 'tidak mau', 'ragelem': 'tidak mau', 'nglaporke': 'melaporkan', 'dilaporke': 'dilaporkan', 'ngancem': 'mengancam',
     'ngapusi': 'menipu', 'apus': 'tipu', 'ngapus': 'menipu', 'diapusi': 'ditipu', 'ngapusi wong': 'menipu orang', 'do': 'pada',
     'ora': 'tidak', 'ra': 'tidak', 'mboten': 'tidak', 'boten': 'tidak', 'durung': 'belum', 'dereng': 'belum', 'dudu': 'bukan',
@@ -100,4 +100,28 @@ STOP_WORDS_JAWA: set = {
     "yo", "ta", "to", "tho", "ki", "lho", "lha",
     "wae", "ae", "bae", "tok", "lah",
     "sampeyan", "sampean", "njenengan"
+}
+
+NLTK_STOPWORDS_ID_MANUAL: set = {
+    'ada', 'adalah', 'adanya', 'adapun', 'hampir', 'halo', 'hallo',
+    'aku', 'amat', 'antar', 'apa', 'apaan', 'hai', 'ett', 'dah',
+    'bahkan', 'baik', 'bakal', 'balik', 'banyak', 'bapak',
+    'baru', 'bawah', 'beberapa', 'begini', 'begitu', 'belum', 'benar', 'ber',
+    'berapa', 'berdasarkan', 'beri', 'berikan', 'bisa', 'boleh',
+    'buat', 'bukan', 'cara', 'dahulu', 'dalam', 'dan', 'dapat', 'dari',
+    'datang', 'dekat', 'demi', 'depan', 'di', 'dia',
+    'dini', 'diri', 'dirimu', 'dulu', 'enggak', 'gue', 'ga', 'gak', 'guna',
+    'hal', 'harus', 'hendak', 'hingga', 'ia', 'ialah', 'ibu', 'ikut',
+    'ingat', 'ingin', 'ini', 'itu', 'jadi', 'jangan', 'jika', 'juga',
+    'justru', 'karena', 'kamu', 'kapan', 'keadaan', 'kembali', 'kemudian',
+    'kepada', 'ketika', 'kita', 'lagi', 'lain', 'langsung', 'lebih', 'luar',
+    'maka', 'malah', 'maupun', 'memang', 'mereka', 'meski', 'meskipun',
+    'nah', 'namun', 'nanti', 'nyata', 'oleh', 'pada', 'padahal', 'paling',
+    'pasti', 'pernah', 'pertama', 'perlu', 'pun', 'rasa', 'saat', 'saja', 'aja',
+    'sama', 'sampai', 'sangat', 'saya', 'sebab', 'sebenarnya', 'sedang',
+    'seharusnya', 'sekarang', 'selain', 'selama', 'semua', 'sering',
+    'sesudah', 'setelah', 'sini', 'situ', 'sudah', 'supaya', 'tapi',
+    'telah', 'tentu', 'tentunya', 'tidak', 'tiap', 'toh', 'untuk',
+    'waktu', 'walaupun', 'yang', 'ya', 'oh', 'eh', 'wah', 'lo', 'gue',
+    'nih', 'dong', 'kok', 'sih', 'lah', 'kah', 'pun', 'deh', 'allah', 'alloh'
 }

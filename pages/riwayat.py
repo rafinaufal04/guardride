@@ -11,10 +11,21 @@ if not st.session_state.get("riwayat"):
     st.info("Belum ada prediksi yang dilakukan. Mulai analisis di halaman '🔍 Analisis Pesan'.")
 else:
     df_riwayat = pd.DataFrame(st.session_state.riwayat)
+    kolom_tampil = [k for k in ["Waktu", "Pesan", "Prediksi"] if k in df_riwayat.columns]
+    df_tampil = df_riwayat[kolom_tampil]
     st.dataframe(
-        df_riwayat,
+        df_tampil,
         use_container_width = True,
         hide_index          = True,
+    )
+
+    csv_riwayat = df_tampil.to_csv(index=False).encode("utf-8-sig")
+    st.download_button(
+        label               = "⬇️ Download Riwayat Prediksi",
+        data                = csv_riwayat,
+        file_name           = "riwayat_prediksi.csv",
+        mime                = "text/csv",
+        use_container_width = True,
     )
 
     st.divider()
