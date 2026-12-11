@@ -27,7 +27,7 @@ def _load_background_base64(image_path: str) -> tuple[str, str]:
     return mime, encoded
 
 
-def terapkan_background(image_path: Path, overlay_opacity: float = 0.50) -> None:
+def terapkan_background(image_path: Path, overlay_opacity: float = 0.85) -> None:
     if not image_path.is_file():
         return
 
